@@ -1,4 +1,4 @@
-# Luis Ángel
+# Luis Ángel Núñez
 
 AI Engineer focused on LLM evaluation and CRM automation. Based in
 Colombia, open to remote roles.
