@@ -11,8 +11,9 @@ number, and I state what a result can and cannot show.
 
 - **[reply-intent-classifier](https://github.com/onls294/reply-intent-classifier)**:
   Claude Haiku vs Claude Sonnet vs a rules baseline for routing WhatsApp
-  sales replies, with confidence intervals and an analysis of costly
-  errors.
+  sales replies, with confidence intervals, an analysis of costly
+  errors, and cost and latency measured through the Claude API
+  (USD 1.49 per 1,000 replies, 0.7 s median with Sonnet).
 - **[messaging-account-recovery-case-study](https://github.com/onls294/messaging-account-recovery-case-study)**:
   how a WhatsApp Business number's quality rating fell and recovered,
   what can and cannot be attributed, and a monitor designed from it.
