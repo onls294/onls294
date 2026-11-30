@@ -16,7 +16,8 @@ number, and I state what a result can and cannot show.
   (USD 1.49 per 1,000 replies, 0.7 s median with Sonnet).
 - **[messaging-account-recovery-case-study](https://github.com/onls294/messaging-account-recovery-case-study)**:
   how a WhatsApp Business number's quality rating fell and recovered,
-  what can and cannot be attributed, and a monitor designed from it.
+  what can and cannot be attributed, and a monitor designed from it and
+  tested on 40 days of real counts (it caught a real relapse one day late).
 - **[voip-billing-audit](https://github.com/onls294/voip-billing-audit)**:
   a reproducible method to separate real from billed call seconds per
   product and flag calls billed off their rounding rule.
