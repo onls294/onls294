@@ -24,7 +24,7 @@ before computing a number, and I state what a result can and cannot show.
   real counts (it caught a real relapse one day late).
 - **[voip-billing-audit](https://github.com/onls294/voip-billing-audit)**: a reproducible method to separate real from billed
   call seconds per product and flag calls billed off their rounding rule.
-- **[spotter-fuel-route-api](https://github.com/onls294/spotter-fuel-route-api)**: a Django API that plans a route across the
+- **[fuel-route-api](https://github.com/onls294/fuel-route-api)**: a Django API that plans a route across the
   USA with the cheapest fuel stops and the total fuel cost, with one routing call per route.
 
 ## 🌱 Now
